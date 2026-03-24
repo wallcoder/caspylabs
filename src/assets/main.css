@@ -1,5 +1,16 @@
 @import "tailwindcss";
 
 @theme{
-  --color-primary: #444;
+  --color-base: #000;
+  --color-primary: #FE4400;
+  --color-secondary: #D9D9D9;
+
+}
+
+.btn {
+  @apply bg-primary text-black py-2 px-3 font-semibold cursor-pointer;
+}
+
+.page-p {
+  @apply px-[2%]
 }
